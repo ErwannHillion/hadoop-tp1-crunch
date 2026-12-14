@@ -1,0 +1,30 @@
+# === Données (ne pas publier) ===
+# Dumps pageviews Wikimedia téléchargés par telecharger.py (~1 Go) et logs Spark
+data/
+!data/.gitkeep
+
+# === Spark ===
+spark-events/
+*.part
+derby.log
+metastore_db/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# === Grafana / Prometheus (volumes runtime) ===
+grafana/data/
+prometheus/data/
+
+# === OS / éditeurs ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
